@@ -6,11 +6,9 @@ town, a City Centre over the river and the Taman Harmoni housing estate.
 
 ## Download (Android)
 
-1. Open the [latest release](https://github.com/CyChan0927/lifetown3d/releases/latest) on your phone.
-2. Download the `.apk` file.
-3. Open it and tap **Install** (allow installing from your browser the first time).
-
-The game checks this page for new versions: **Phone > Settings > Check for updates**.
+No public release has been posted yet. When one is, it will be on the
+[Releases](https://github.com/CyChan0927/lifetown3d/releases) page: download the `.apk` on your phone,
+open it and tap **Install**. The game checks for new releases: **Phone > Settings > Check for updates**.
 
 ## Credits
 
